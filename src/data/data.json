@@ -1,0 +1,156 @@
+{
+  "Header": {
+    "title": "L & L Uniformes",
+    "paragraph": "Somos una empresa dedicada a la fabricación y venta de uniformes escolares e institucionales. Contamos con más de 20 años de experiencia en el rubro, brindando productos de calidad y un excelente servicio a nuestros clientes.",
+    "buttonText": "Contáctanos",
+    "buttonLink": "#contact"
+  },
+  "About": {
+    "paragraph": "L & L Uniformes es una empresa familiar que se ha consolidado en el mercado de uniformes escolares e institucionales gracias a su compromiso con la calidad y la satisfacción del cliente. Nuestro equipo de profesionales está altamente capacitado para ofrecer asesoramiento personalizado y soluciones a medida para cada cliente. Nos enorgullece trabajar con materiales de primera calidad y técnicas de fabricación avanzadas para garantizar la durabilidad y comodidad de nuestros productos. En L & L Uniformes, nos esforzamos por superar las expectativas de nuestros clientes y construir relaciones a largo plazo basadas en la confianza y el respeto mutuo."
+  },  
+ 
+  "Services": [
+    {
+      "icon": "fa fa-opencart",
+      "name": "Bordado",
+      "text": "Especializados en bordados escolares, empresariales e industriales, con máquinas acordes para que el trabajo automatizado, sea rápido y eficaz."
+    },
+    {
+      "icon": "fa fa-opencart",
+      "name": "Estampado",
+      "text": "Estampado con tecnología DTF y con vinilo termotransferible, asegurando la calidad de imagen como el cuidado de la prenda para mayor durabilidad."
+    },
+    {
+      "icon": "fa fa-cloud-download",
+      "name": "Lorem ipsum dolor",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    },
+    {
+      "icon": "fa fa-language",
+      "name": "Consectetur adipiscing",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    }
+  ],
+  "Testimonials": [
+    {
+      "img": "img/logoescuela/logosantocristo.png",
+      "text": "\"Nuestra escuela debido al importante desarrollo que ha tenido el barrio está quedando prácticamente incorporado al centro de la ciudad y podemos decir que a corto plazo el sector observara un desarrollo muy importante.\"",
+      "name": "Instituto Santo Cristo"
+    },
+    {
+      "img": "img/logoescuela/logobioycasares.png",
+      "text": "\"Desde hace más de 25 años trabajamos en guiar y colaborar en la formación integral de nuestros alumnos con una pedagógica fundamentada en la construcción activa del conocimiento y articulada con los otros niveles de nuestra institución.\"",
+      "name": "Colegio Bioy Casares"
+    },
+    {
+      "img": "img/logoescuela/logoirgm.png",
+      "text": "\"Instituto formadores de líderes en economía y administración. Nuestra misión es promover el desarrollo pleno de las capacidades intelectuales, sociales y personales, fomentando el pensamiento crítico, el respeto a la diversidad y las habilidades necesarias para una participación activa y constructiva en la sociedad. .\"",
+      "name": "Instituto Parroquial San José"
+    },
+    {
+      "img": "img/logoescuela/logoluterano.png",
+      "text": "\"Amor y servicio es el lema que orienta las reglas básicas de convivencia de esta institución, y que propicia el clima para un desarrollo físico, intelectual y espiritual de cada uno de sus educandos, hasta lograr la autonomía moral de cada uno de sus integrantes en las mencionadas dimensiones.\"",
+      "name": "Instituto Luterano Concordia"
+    },
+    {
+      "img": "img/logoescuela/logoparroquialsanjose.png",
+      "text": "\"Nuestro proyecto pedagógico pastoral impulsa una formación que es para toda la vida. Educamos desde la fe, porque el verdadero aprendizaje nace en el corazón.\"",
+      "name": "Instituto Parroquial San José"
+    },
+    {
+      "img": "img/logoescuela/logopiox.png",
+      "text": "\"Somos una institución reconocida por su excelencia académica y su profundo compromiso evangelizador. Aspiramos a egresar jóvenes con una sólida formación en valores, capaces de ejercer un liderazgo positivo, transformar su entorno social y personal, y construir un mundo más justo y solidario.\"",
+      "name": "Instituto Salesiano Pio X"
+    }
+  ],
+  "Team": [
+    {
+      "img": "img/team/01.jpg",
+      "name": "John Doe",
+      "job": "Director"
+    },
+    {
+      "img": "img/team/02.jpg",
+      "name": "Mike Doe",
+      "job": "Senior Designer"
+    },
+    {
+      "img": "img/team/03.jpg",
+      "name": "Jane Doe",
+      "job": "Senior Designer"
+    },
+    {
+      "img": "img/team/04.jpg",
+      "name": "Karen Doe",
+      "job": "Project Manager"
+    }
+  ],
+  "Contact": {
+    "Dirección": "Av. J. M. de Pueyrredón 1361",
+    "Teléfono": "+54 351 805 0291",
+    "Email": "lyluniformesesc@gmail.com",
+    "Facebook": "https://www.facebook.com/profile.php?id=61581401306202",
+    "Instagram": "https://www.instagram.com/lyl_cba/",
+    "Linkedin": "https://www.linkedin.com/in/lyl-uniformes-8b4b621b1/"
+  },
+  "Features": [
+    {
+      "icon": "fa fa-comments-o",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    },
+    {
+      "icon": "fa fa-bullhorn",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    },
+    {
+      "icon": "fa fa-group",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    },
+    {
+      "icon": "fa fa-magic",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    }
+  ],
+    "ImageCarousel": [
+    {
+      "image": "../../public/img/bordado.jpeg",
+      "alt": "Bordado"
+    },
+    {
+      "image": "../../public/img/bordado2.jpeg",
+      "alt": "Bordado 2"
+    },
+    {
+      "image": "../../public/img/escolar.jpeg",
+      "alt": "Uniformes escolares"
+    },
+    {
+      "image": "../../public/img/estampado.jpeg",
+      "alt": "Frente Local"
+    },
+    {
+      "image": "img/proyectolyl.png",
+      "alt": "Proyecto LYL"
+    },
+    {
+      "image": "img/portada.png",
+      "alt": "Portada"
+    },
+    {
+      "image": "img/WhatsApp Image 2025-09-07 at 19.45.26.jpeg",
+      "alt": "Trabajo 1"
+    },
+    {
+      "image": "img/WhatsApp Image 2025-09-07 at 19.46.03.jpeg",
+      "alt": "Trabajo 2"
+    },
+    {
+      "image": "img/WhatsApp Image 2025-09-07 at 19.57.33.jpeg",
+      "alt": "Trabajo 3"
+    }
+  ]
+}
